@@ -1,62 +1,17 @@
-# <div align="center"><h3><b>Hi there 👋, I'm Mohammed Faizan Shafi</b></h3></div>
+# Hi, I'm Faizan
 
-## <div align="center">Full Stack Developer | Bangalore, India</div>
-                                                         
+**AI Security · AppSec · IAM**
 
-## 💻 Projects
+When an AI agent asks to use a tool, how do we know it has permission for that specific action? I use Python and authorization models to test those decisions.
 
-**Pizza Ordering Platform Backend** [**(View)**](https://github.com/faizan7423/PizzaAppBackend)
+## What I'm working on
 
-- Developed Java-based **backend** for a dynamic **Pizza Ordering System** using **Spring Boot** and **Hibernate**.
-- Constructed **RESTful APIs** handling user functions, order processing, and cart management.
--	Implemented robust error handling and **custom exceptions** to ensure system reliability.
--	Applied **Mockito** for **unit testing**, ensuring code stability and functionality.
+- **AI Security** · In [OpenFGA's MCP gateway example](https://github.com/openfga/sample-stores/tree/main/stores/mcp-gateway), I'm testing whether a tool grant stays with the right agent. If one agent can send a message, another agent in the same organization should still need its own grant.
+- **AppSec** · In [DefectDojo](https://github.com/DefectDojo/django-DefectDojo), I'm working on a fix for npm and Yarn audit reports. When one advisory lists `CWE-400, CWE-1333`, the importer should keep both IDs and finish processing the report.
+- **IAM** · I work in identity and access management in Bangalore, with a focus on single sign-on, conditional access and role-based permissions.
 
-**Pizza Ordering Platform Frontend**  [**(View)**](https://github.com/faizan7423/PizzaAppFrontend)
+## Earlier projects
 
--	Created a user-friendly UI using **React.js**, enhancing the Pizza Ordering System's dynamic experience.
--	Utilized **React Router** to ensure seamless navigation across the application.
--	Employed contemporary **UI libraries** and **frameworks** for creating responsive and interactive designs.
--	Integrated **state management** tools such as **Redux** or **Context API** for efficient data flow control and improved application scalability.
+I built a pizza ordering app with a [Spring Boot API](https://github.com/faizan7423/PizzaAppBackend) and a [React frontend](https://github.com/faizan7423/PizzaAppFrontend). I also used Python to explore [Glassdoor job listings](https://github.com/faizan7423/Glassdoor-Exploratory-Data-Analysis) and collect [IMDb series data](https://github.com/faizan7423/Webscraping).
 
-
-**Exploratory Data Analysis and Visualization of Glassdoor Jobs** [**(View)**](https://jovian.com/mdfaizan5262426/exploratory-data-analysis-on-glassdoor-jobs-using-python)
-
-- Analyzed data for **160k+ jobs** containing 18 columns, by merging 2 datasets using **Pandas**
-- Created visualizations (Line charts, Bar charts, Geo heatmaps, etc.) using **Seaborn** & **Plotly**  
-- **Data Science jobs** are mostly in **IT & Business services** sector & **Singapore**, Paris are the top locations
-
-**Scrapping Top 100 Animated Series from IMDB** [**(View)**](https://jovian.com/mdfaizan5262426/scraping-top-imdb-animated-series)
-
-- Scrapped top animated series from https://www.imdb.com/ using **requests** and **BeautifulSoup4**
-- Built functions to parse anime title, rating, description, year duration and creator name etc. details
-- Stored data consisting of 100 rows x 7 columns into Top100_Anime.csv using **Pandas**
-
-## 🌱 What I'm Learning
-
-- TypeScript
-
-
-## 📫 How to Reach Me 
-
-- [**mdfaizan5262426@gmail.com**](mailto:mdfaizan5262426@gmail.com)
-
-
-## 👥 Connect with me:
-
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-faizan-shafi-90394b221/)
-[![Twitter](https://img.shields.io/badge/twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white)](https://twitter.com/mdfaizan_shafi)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@mdfaizan5262426)
--->
-## 💻 Languages and Tools
-
-[<img align="left" alt="Java" width="36px" src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo--v2.png" style="padding-right:10px;" />](https://www.oracle.com/java/)
-[<img align="left" alt="Spring Boot" width="36px" src="https://img.icons8.com/color/48/000000/spring-logo.png" style="padding-right:10px;" />](https://spring.io/projects/spring-boot)
-[<img align="left" alt="PostgreSQL" width="36px" src="https://img.icons8.com/color/48/000000/postgreesql.png" style="padding-right:10px;" />](https://www.postgresql.org/)
-[<img align="left" alt="JavaScript" width="36px" src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" style="padding-right:10px;" />](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[<img align="left" alt="React" width="36px" src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" style="padding-right:10px;" />](https://reactjs.org/)
-[<img align="left" alt="Python" width="36px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/600px-Python-logo-notext.svg.png" style="padding-right:10px;" />](https://www.python.org/)
-[<img align="left" alt="Tableau" width="36px" src="https://cdn.worldvectorlogo.com/logos/tableau-software.svg" style="padding-right:10px;" />](https://www.tableau.com/) 
-[<img align="left" alt="Google Colab" width="36px" src="https://colab.research.google.com/img/colab_favicon_256px.png" style="padding-right:10px;" />](https://colab.research.google.com/)
-
-<br />
+[LinkedIn](https://www.linkedin.com/in/mohammed-faizan-shafi-90394b221/) · [Medium](https://medium.com/@mdfaizan5262426) · [Twitter](https://twitter.com/mdfaizan_shafi) · [Email](mailto:mdfaizan5262426@gmail.com)
