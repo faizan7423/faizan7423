@@ -24,11 +24,9 @@ I automate vulnerability reporting and review the libraries, plugins and extensi
 
 ## <img src="assets/03.png" width="34" alt="03"> &nbsp; IAM
 
-**Outlook works on a Mac. Why does the same mailbox fail to open in a browser?**
+**When someone changes teams, what happens to their old permissions?**
 
-I manage single sign-on, privileged access and Conditional Access in Microsoft Entra ID. For this case, I’d check whether Outlook reused an existing session. Then I’d compare fresh sign-ins to see which device details reached Entra and which policy decided the outcome.
-
-[Compare the two sign-ins →](notes/sign-in-events.md)
+I work on identity and access management across the employee lifecycle. When someone moves to a new role, I check which permissions they need, which ones they inherited through group membership and which ones they should lose.
 
 ---
 
