@@ -6,31 +6,27 @@
 
 ## <img src="assets/01.png" width="34" alt="01"> &nbsp; AI Security
 
-In a local copy of [OpenFGA’s MCP example](https://github.com/openfga/sample-stores/tree/main/stores/mcp-gateway), I gave the assistant an extra permission. **All 11 checks still passed.**
+**If I approve an AI agent sending a message to one channel, what happens when it changes the destination?**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/grants-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/grants-light.png">
-  <img src="assets/grants-light.png" width="100%" alt="The triage bot can search channels and send messages. I deliberately gave the assistant an unexpected read_channel grant.">
-</picture>
+I build authorization controls for agents that call tools through the Model Context Protocol (MCP). I check the identity behind the request, the tool, and the arguments the user approved. If the destination changes, the agent needs fresh authorization before the tool runs.
 
-I’d checked whether the assistant could search or send. I’d never asked what else it could do. So I used `ListObjects` to compare each agent’s full tool list against what I expected. The assistant’s list should have been empty. It contained `read_channel`.
-
-[What the checks missed →](notes/agent-permissions.md)
+| The user approves a message to `#support` | Decision |
+| --- | --- |
+| The same agent sends the approved message to `#support` | Allow once |
+| The agent switches to `#general` | Require fresh approval |
+| A second agent tries to reuse the approval | Deny |
 
 ## <img src="assets/02.png" width="34" alt="02"> &nbsp; AppSec
 
-A single advisory with two weakness IDs could stop an entire scan from importing. I chose `CWE-94,CWE-77` for the Yarn test because **the order matters**. Sorting the IDs would quietly make `77` the primary classification.
+**Which critical findings appeared since the last scan?**
 
-My local patch for [DefectDojo #17230](https://github.com/DefectDojo/django-DefectDojo/issues/17230) preserves the order in npm v6 and Yarn Classic reports. Both regression tests failed before the fix. All 62 selected Django tests passed afterward.
-
-[What changed on the second scan →](notes/report-imports.md)
+I automate vulnerability reporting and review the libraries, plugins and extensions teams want to add to their applications. When I compare scans, I look at the affected component, its version and where it runs. A flat finding count can hide a new issue if another one closed in the same release.
 
 ## <img src="assets/03.png" width="34" alt="03"> &nbsp; IAM
 
 **Outlook works on a Mac. Why does the same mailbox fail to open in a browser?**
 
-I work with Microsoft Entra ID, single sign-on and role-based access. I’d start by comparing the two sign-ins and the Conditional Access policies that applied. Did the browser present a device ID? If it did, what compliance state did Entra see?
+I manage single sign-on, privileged access and Conditional Access in Microsoft Entra ID. For this case, I’d check whether Outlook reused an existing session. Then I’d compare fresh sign-ins to see which device details reached Entra and which policy decided the outcome.
 
 [Compare the two sign-ins →](notes/sign-in-events.md)
 
